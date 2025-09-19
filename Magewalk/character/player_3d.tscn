@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://w6ew4qml7wxr"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dwj6y"]
+height = 2.33504
+
+[node name="CollisionShape3D" type="CollisionShape3D"]
+shape = SubResource("CapsuleShape3D_dwj6y")

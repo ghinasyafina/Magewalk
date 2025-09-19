@@ -1,0 +1,31 @@
+# Godot-specific ignores
+.import/
+export.cfg
+export_presets.cfg
+.mono/
+data_*/
+
+# Godot 4+ specific
+.godot/
+
+# General
+.tmp/
+logs/
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+
+# Build files
+builds/
+exports/
